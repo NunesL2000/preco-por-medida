@@ -1,0 +1,10 @@
+{
+  "nome": "Preço por Medida",
+  "linguagem": "Python",
+  "descricao": "Compara dois preços por quantidade na mesma unidade.",
+  "execucao": "python app.py 10 500 18 1000",
+  "teste": [
+    "python",
+    "teste.py"
+  ]
+}
